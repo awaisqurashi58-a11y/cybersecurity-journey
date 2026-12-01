@@ -1,0 +1,69 @@
+# CIA Triad – Core Principles of Cybersecurity
+
+## Introduction
+
+The CIA Triad is a fundamental model of information security. It consists of three core principles: Confidentiality, Integrity, and Availability.
+
+These principles help organizations protect their information and systems.
+
+## 1. Confidentiality
+
+**Definition:** Confidentiality ensures that information is accessible only to authorized individuals.
+
+**Example:**
+A bank customer should only be able to access their own account details. Other customers must not be able to view their personal information.
+
+**Security Measures:**
+- Password protection
+- Multi-Factor Authentication (MFA)
+- Data Encryption
+- Access Control
+
+## 2. Integrity
+
+**Definition:** Integrity ensures that information remains accurate, complete, and protected from unauthorized modification.
+
+**Example:**
+If a bank account balance is Rs. 50,000, an unauthorized person must not be able to change it to Rs. 80,000.
+
+**Security Measures:**
+- Hashing
+- Digital Signatures
+- File Integrity Monitoring
+- Access Permissions
+
+## 3. Availability
+
+**Definition:** Availability ensures that information and systems are accessible to authorized users whenever needed.
+
+**Example:**
+Customers should be able to access online banking services when they need to transfer money or check their account balance.
+
+**Security Measures:**
+- Regular Backups
+- Disaster Recovery
+- System Monitoring
+- Redundant Systems
+- DDoS Protection
+
+## Real-World Banking Example
+
+| Principle | Banking Example |
+|---|---|
+| Confidentiality | Protecting customer account information |
+| Integrity | Preventing unauthorized balance changes |
+| Availability | Keeping online banking services accessible |
+
+## Key Learnings
+
+- Confidentiality protects information from unauthorized access.
+- Integrity protects information from unauthorized modification.
+- Availability ensures reliable access to systems and information.
+
+## Conclusion
+
+The CIA Triad provides the foundation for understanding information security and is an essential concept in cybersecurity.
+
+**Status:** Completed – Theory
+
+**Practical Status:** Pending
